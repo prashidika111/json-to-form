@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org",
+  "title": "Contact Form",
+  "type": "object",
+  "required": [
+    "name",
+    "email"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "title": "Full Name",
+      "minLength": 2
+    },
+    "email": {
+      "type": "string",
+      "title": "Email Address",
+      "format": "email"
+    },
+    "age": {
+      "type": "integer",
+      "title": "Age",
+      "minimum": 18
+    },
+    "message": {
+      "type": "string",
+      "title": "Message"
+    }
+  }
+}

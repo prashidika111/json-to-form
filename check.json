@@ -1,0 +1,33 @@
+{
+    "title": "Health Survey",
+    "fields": [
+        {
+            "id": "text_43503814563327925",
+            "type": "text",
+            "label": "Name:",
+            "placeholder": "Enter your name"
+        },
+        {
+            "id": "text_6476300728729601",
+            "type": "text",
+            "label": "Age",
+            "placeholder": "enter your age"
+        },
+        {
+            "id": "select_15919998370542532",
+            "type": "select",
+            "label": "Gender:",
+            "options": [
+                {
+                    "label": "Male",
+                    "value": "1"
+                },
+                {
+                    "label": "Female",
+                    "value": "2"
+                }
+            ],
+            "placeholder": ""
+        }
+    ]
+}
